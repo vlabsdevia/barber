@@ -1,274 +1,1046 @@
 <!DOCTYPE html>
-
-<html class="dark" lang="en"><head>
+<html class="dark" lang="en">
+<head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pintos Barberes Tuyo — The Cleanest Cuts on the Southside</title>
+<meta name="description" content="Hot-towel shaves and master fades on Jacksonville's Southside. 30 minutes flat. Walk in tense, walk out razor-sharp."/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "error": "#ffb4ab",
-                    "on-tertiary-container": "#997835",
-                    "on-tertiary-fixed-variant": "#5d4201",
-                    "background": "#121414",
-                    "secondary-fixed-dim": "#e7bdb1",
-                    "surface-dim": "#121414",
-                    "on-secondary-fixed": "#2c160e",
-                    "on-primary": "#313030",
-                    "secondary-fixed": "#ffdbd0",
-                    "surface": "#121414",
-                    "tertiary-container": "#1a1000",
-                    "on-secondary-fixed-variant": "#5d4037",
-                    "on-secondary": "#442a22",
-                    "on-surface": "#e2e2e2",
-                    "on-secondary-container": "#d4aca0",
-                    "on-surface-variant": "#c4c7c7",
-                    "on-background": "#e2e2e2",
-                    "error-container": "#93000a",
-                    "on-tertiary": "#412d00",
-                    "primary": "#c8c6c5",
-                    "surface-container": "#1e2020",
-                    "surface-tint": "#c8c6c5",
-                    "surface-bright": "#38393a",
-                    "on-primary-fixed": "#1c1b1b",
-                    "outline-variant": "#444748",
-                    "primary-fixed": "#e5e2e1",
-                    "primary-fixed-dim": "#c8c6c5",
-                    "inverse-surface": "#e2e2e2",
-                    "tertiary-fixed": "#ffdea5",
-                    "tertiary": "#e9c176",
-                    "on-primary-fixed-variant": "#474646",
-                    "on-tertiary-fixed": "#261900",
-                    "secondary-container": "#5d4037",
-                    "inverse-on-surface": "#2f3131",
-                    "inverse-primary": "#5f5e5e",
-                    "surface-container-highest": "#333535",
-                    "tertiary-fixed-dim": "#e9c176",
-                    "surface-container-lowest": "#0d0e0f",
-                    "surface-variant": "#333535",
-                    "on-error": "#690005",
-                    "outline": "#8e9192",
-                    "primary-container": "#121212",
-                    "on-error-container": "#ffdad6",
-                    "secondary": "#e7bdb1",
-                    "on-primary-container": "#7e7d7d",
-                    "surface-container-low": "#1a1c1c",
-                    "surface-container-high": "#282a2b"
-            },
-            "borderRadius": {
-                    "DEFAULT": "0.125rem",
-                    "lg": "0.25rem",
-                    "xl": "0.5rem",
-                    "full": "0.75rem"
-            },
-            "spacing": {
-                    "lg": "48px",
-                    "sm": "12px",
-                    "xs": "4px",
-                    "xl": "80px",
-                    "margin": "32px",
-                    "gutter": "24px",
-                    "md": "24px",
-                    "base": "8px"
-            },
-            "fontFamily": {
-                    "headline-lg": ["Noto Serif"],
-                    "body-lg": ["Manrope"],
-                    "headline-xl": ["Noto Serif"],
-                    "body-md": ["Manrope"],
-                    "headline-md": ["Noto Serif"],
-                    "label-sm": ["Manrope"]
-            },
-            "fontSize": {
-                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
-                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
-                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
-                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
-                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}]
-            }
-          },
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "background": "#0d0e0f",
+          "surface": "#121414",
+          "surface-low": "#1a1c1c",
+          "surface-mid": "#1e2020",
+          "surface-high": "#282a2b",
+          "surface-highest": "#333535",
+          "on-surface": "#e8e6e2",
+          "on-surface-variant": "#b8b6b0",
+          "outline": "#444748",
+          "outline-variant": "#2a2c2c",
+          "tertiary": "#e9c176",
+          "tertiary-dim": "#c9a25a",
+          "tertiary-deep": "#7a5a1a",
+          "on-tertiary": "#1a1000",
+          "secondary": "#e7bdb1",
+          "leather": "#3a261c",
+          "leather-deep": "#241710",
+          "ink": "#0a0b0c"
         },
+        fontFamily: {
+          serif: ["'Cormorant Garamond'", "Georgia", "serif"],
+          sans: ["'Manrope'", "system-ui", "sans-serif"]
+        }
       }
-    </script>
-<style>.leather-texture {
-    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDt90IpLxjQnZpK4Mx-wsP1y9IsKukW3DIJ-1VP6VvAQ7_C_8waJXhUsxJbma_-tS7XzbIyvHPvcgBfnS1lAlcclt4xKoxAwCnZJW0JUnY-e6U5xgt6C0UQqTIVtc0OGEAgYJFmt4vz6RBTESoxvTnz_Yqw7tc8D24pc4mZ8-S0TZqDoMz8E_F-x8ZiMqxdDF324I_AYsgIYAjsaV5mgPTPnCb_VJdQUclnwXXqx6dOjp90JXTU6tPH6h0ZZB20pn0xbqsrcHXsa-RI);
-    background-blend-mode: overlay
     }
-.brass-glow {
-    box-shadow: 0 0 20px rgba(233, 193, 118, 0.15)
-    }
-.dotted-leader {
-    border-bottom: 2px dotted #444748;
+  }
+</script>
+<style>
+  :root {
+    --brass: #e9c176;
+    --brass-dim: #c9a25a;
+    --brass-deep: #7a5a1a;
+    --ink: #0a0b0c;
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Manrope', system-ui, sans-serif;
+    background: #0d0e0f;
+    color: #e8e6e2;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Grain overlay — subtle film-grain texture for tactile heritage feel */
+  .grain::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.08;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  /* Display serif punch */
+  .display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    line-height: 0.92;
+  }
+  .italic-accent {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--brass);
+  }
+
+  /* Editorial section numerals */
+  .numeral {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--brass);
+    font-size: 0.95rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+  }
+
+  /* Hairline brass dividers */
+  .hairline {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--brass-deep) 20%, var(--brass) 50%, var(--brass-deep) 80%, transparent);
+    opacity: 0.5;
+  }
+  .hairline-short {
+    width: 80px;
+    height: 1px;
+    background: var(--brass);
+  }
+
+  /* Brass glow */
+  .brass-glow {
+    box-shadow: 0 0 24px -4px rgba(233, 193, 118, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+  .brass-glow-strong {
+    box-shadow: 0 0 40px -8px rgba(233, 193, 118, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  /* Dotted leaders for menu */
+  .dotted-leader {
+    border-bottom: 1.5px dotted #444748;
     flex-grow: 1;
-    margin: 0 8px;
-    margin-bottom: 6px
-    }</style>
+    margin: 0 14px 6px;
+  }
+
+  /* Marquee */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    mask-image: linear-gradient(90deg, transparent, black 10%, black 90%, transparent);
+  }
+  .marquee-track {
+    display: flex;
+    animation: marquee 38s linear infinite;
+    will-change: transform;
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* Scroll reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 1s cubic-bezier(.2,.8,.2,1), transform 1s cubic-bezier(.2,.8,.2,1);
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-delay-1 { transition-delay: .08s; }
+  .reveal-delay-2 { transition-delay: .16s; }
+  .reveal-delay-3 { transition-delay: .24s; }
+  .reveal-delay-4 { transition-delay: .32s; }
+  .reveal-delay-5 { transition-delay: .40s; }
+
+  /* Hero kicker animation */
+  @keyframes shimmer {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+  }
+  .pulse-dot {
+    animation: shimmer 2.4s ease-in-out infinite;
+  }
+
+  /* CTA primary */
+  .cta {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(180deg, #f0cb84 0%, #c9a25a 100%);
+    color: #1a1000;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 18px 32px;
+    box-shadow: 0 0 30px -6px rgba(233, 193, 118, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+    transition: all .25s ease;
+  }
+  .cta:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 36px -6px rgba(233, 193, 118, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  }
+  .cta:active { transform: translateY(0) scale(.985); }
+  .cta-arrow { transition: transform .25s ease; }
+  .cta:hover .cta-arrow { transform: translateX(4px); }
+
+  /* Ghost CTA */
+  .cta-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(233, 193, 118, 0.35);
+    color: #e8e6e2;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 17px 28px;
+    transition: all .25s ease;
+  }
+  .cta-ghost:hover {
+    border-color: var(--brass);
+    color: var(--brass);
+    background: rgba(233, 193, 118, 0.04);
+  }
+
+  /* Star rating */
+  .star-row {
+    display: inline-flex;
+    gap: 2px;
+    color: var(--brass);
+  }
+  .star { font-size: 14px; }
+
+  /* FAQ */
+  details {
+    border-top: 1px solid rgba(68, 71, 72, 0.5);
+  }
+  details:last-child { border-bottom: 1px solid rgba(68, 71, 72, 0.5); }
+  details summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 28px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(20px, 2.4vw, 28px);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    color: #e8e6e2;
+    transition: color .25s ease;
+  }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after {
+    content: "+";
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 32px;
+    color: var(--brass);
+    transition: transform .3s ease;
+  }
+  details[open] summary { color: var(--brass); }
+  details[open] summary::after { content: "—"; transform: rotate(0); }
+  details .faq-body {
+    padding: 0 0 28px;
+    color: #b8b6b0;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 680px;
+  }
+
+  /* Sticky mobile CTA bar */
+  .mobile-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 60;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0;
+    background: rgba(13, 14, 15, 0.96);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(233, 193, 118, 0.25);
+    transform: translateY(100%);
+    transition: transform .35s cubic-bezier(.2,.8,.2,1);
+  }
+  .mobile-bar.show { transform: translateY(0); }
+  @media (min-width: 768px) { .mobile-bar { display: none; } }
+
+  /* Marquee items */
+  .marquee-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 0 28px;
+    white-space: nowrap;
+    color: #b8b6b0;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 18px;
+    letter-spacing: 0.02em;
+  }
+  .marquee-item .dot {
+    width: 4px; height: 4px; border-radius: 50%;
+    background: var(--brass);
+  }
+
+  /* Editorial pull quote */
+  .pullquote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: #e8e6e2;
+  }
+
+  /* Numeric count */
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: var(--brass);
+  }
+
+  /* Layered hero glow */
+  .hero-glow {
+    position: absolute;
+    pointer-events: none;
+    width: 60vw; height: 60vw;
+    max-width: 900px; max-height: 900px;
+    right: -20%; top: 20%;
+    background: radial-gradient(circle at center, rgba(233, 193, 118, 0.18), transparent 60%);
+    filter: blur(20px);
+    z-index: 1;
+  }
+
+  /* Subtle leather panel */
+  .leather-panel {
+    background:
+      linear-gradient(135deg, rgba(58, 38, 28, 0.7), rgba(36, 23, 16, 0.9)),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.5'/></svg>");
+    background-blend-mode: overlay;
+  }
+
+  /* Vertical text */
+  .vertical-text {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    font-size: 11px;
+    color: var(--brass-dim);
+  }
+
+  /* Smooth nav */
+  .nav-blur {
+    background: rgba(13, 14, 15, 0.7);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    border-bottom: 1px solid rgba(233, 193, 118, 0.08);
+  }
+
+  /* Open dot indicator */
+  .open-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #6dd96d;
+    box-shadow: 0 0 10px #6dd96d;
+  }
+
+  /* Section eyebrow */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--brass);
+    font-weight: 600;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 36px; height: 1px;
+    background: var(--brass);
+  }
+
+  /* Customer chip */
+  .avatar {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid rgba(233, 193, 118, 0.25);
+  }
+
+  /* Selection */
+  ::selection { background: var(--brass); color: #1a1000; }
+</style>
 </head>
-<body class="bg-background text-on-background font-body-md selection:bg-tertiary selection:text-on-tertiary">
-<!-- Top Navigation Bar -->
-<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-8 py-5 max-w-[1200px] mx-auto left-0 right-0 bg-stone-950/95 backdrop-blur-sm shadow-2xl border-b border-stone-800">
-<div class="text-xl font-bold tracking-widest text-amber-500 font-serif uppercase">Pintos Barberes Tuyo</div>
-<div class="hidden md:flex items-center gap-8">
-<a class="font-serif tracking-normal text-sm uppercase text-amber-500 border-b-2 border-amber-500 pb-1 hover:text-amber-200 transition-colors duration-300" href="index.html">Home</a>
-<a class="font-serif tracking-normal text-sm uppercase text-stone-400 hover:text-amber-200 transition-colors duration-300" href="services.html">Services</a>
-<a class="font-serif tracking-normal text-sm uppercase text-stone-400 hover:text-amber-200 transition-colors duration-300" href="#">About Us</a>
-<a class="font-serif tracking-normal text-sm uppercase text-stone-400 hover:text-amber-200 transition-colors duration-300" href="booking.html">Booking</a>
-<a class="font-serif tracking-normal text-sm uppercase text-stone-400 hover:text-amber-200 transition-colors duration-300" href="#">Location</a>
-</div>
-<a class="inline-block bg-tertiary text-on-tertiary-fixed font-label-sm px-6 py-2 uppercase tracking-widest active:scale-95 transition-transform duration-200 brass-glow" href="booking.html">
-            Book Now
-        </a>
+<body class="grain">
+
+<!-- ===================== TOP NAV ===================== -->
+<nav id="topnav" class="fixed top-0 left-0 right-0 z-50 nav-blur transition-all">
+  <div class="max-w-[1280px] mx-auto px-6 md:px-10 flex justify-between items-center py-4 md:py-5">
+    <a href="index.html" class="flex items-center gap-3">
+      <span class="display text-xl md:text-2xl tracking-tight text-on-surface">Pintos<span class="italic-accent"> &amp; </span>Barberes</span>
+    </a>
+    <div class="hidden md:flex items-center gap-9">
+      <a class="text-[12px] font-medium tracking-[0.18em] uppercase text-tertiary border-b border-tertiary pb-0.5" href="index.html">Home</a>
+      <a class="text-[12px] font-medium tracking-[0.18em] uppercase text-on-surface-variant hover:text-tertiary transition" href="services.html">Services</a>
+      <a class="text-[12px] font-medium tracking-[0.18em] uppercase text-on-surface-variant hover:text-tertiary transition" href="#story">The Studio</a>
+      <a class="text-[12px] font-medium tracking-[0.18em] uppercase text-on-surface-variant hover:text-tertiary transition" href="#sanctuary">Visit</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="tel:+19045550123" class="hidden md:flex items-center gap-2 text-[12px] tracking-[0.16em] uppercase text-on-surface-variant hover:text-tertiary transition">
+        <span class="material-symbols-outlined text-[18px]">call</span>
+        (904) 555-0123
+      </a>
+      <a class="cta !py-3 !px-5 !text-[11px]" href="booking.html">
+        Reserve <span class="cta-arrow">→</span>
+      </a>
+    </div>
+  </div>
 </nav>
-<!-- Hero Section -->
-<header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
-<div class="absolute inset-0 z-0">
-<img alt="Vintage Barber Shop" class="w-full h-full object-cover opacity-40 grayscale" data-alt="dramatic wide shot of a vintage leather barber chair in a dark moody barbershop with warm accent lighting and dust motes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3L9ZJ5tx1vfvW0M5KBs0QTYmoxSDs1Ky92rGvSro51nrQ0E8CB_Qri6ZL8k54BnZF1-gySAv6dJ11e5Dx8WC7hsU9x3we_FjTPsoT9uR83E55g0mSZ4cld_u2bmr0o0X64F8aisZwZtjcxAnbM82YcWb7_2pArOA4-stOPP4_7X7PEmplirex_Vqh50fpg0QlidN8uxfXt9AF_AcxBtSoSixJCJaYNYR20vMl2CsUS28O8UfrrPKJn9jGDq0AqfvgDowajAAb2JSL"/>
-<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
-</div>
-<div class="container mx-auto max-w-[1200px] px-8 relative z-10">
-<div class="max-w-2xl">
-<span class="text-tertiary font-label-sm uppercase tracking-[0.3em] mb-4 block">Est. 2024</span>
-<h1 class="font-headline-xl text-on-background mb-6 leading-none">
-                    Master Craftsmanship <br/> <span class="text-tertiary">in Jacksonville</span>
-</h1>
-<p class="font-body-lg text-on-surface-variant mb-10 max-w-lg">
-                    Experience the pinnacle of grooming. We blend traditional techniques with modern precision to redefine the art of the haircut.
-                </p>
-<div class="flex items-center gap-6">
-<a class="inline-block bg-tertiary text-on-tertiary font-label-sm px-10 py-4 uppercase tracking-widest brass-glow hover:bg-tertiary-fixed transition-all" href="booking.html">
-                        Book Your Chair
-                    </a>
-<a class="inline-block border border-outline-variant text-on-surface font-label-sm px-10 py-4 uppercase tracking-widest hover:border-tertiary transition-all" href="services.html">
-                        View Services
-                    </a>
-</div>
-</div>
-</div>
+
+<!-- ===================== HERO ===================== -->
+<header class="relative min-h-[100vh] flex items-end overflow-hidden pt-28">
+  <!-- Background image -->
+  <div class="absolute inset-0 z-0">
+    <img alt="A vintage barber chair under low warm light"
+         class="w-full h-full object-cover opacity-40 grayscale-[60%]"
+         src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3L9ZJ5tx1vfvW0M5KBs0QTYmoxSDs1Ky92rGvSro51nrQ0E8CB_Qri6ZL8k54BnZF1-gySAv6dJ11e5Dx8WC7hsU9x3we_FjTPsoT9uR83E55g0mSZ4cld_u2bmr0o0X64F8aisZwZtjcxAnbM82YcWb7_2pArOA4-stOPP4_7X7PEmplirex_Vqh50fpg0QlidN8uxfXt9AF_AcxBtSoSixJCJaYNYR20vMl2CsUS28O8UfrrPKJn9jGDq0AqfvgDowajAAb2JSL"/>
+    <div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-background/40"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-background via-background/30 to-transparent"></div>
+  </div>
+  <div class="hero-glow"></div>
+
+  <!-- Vertical edge label -->
+  <div class="hidden lg:block absolute left-6 top-1/2 -translate-y-1/2 z-10 vertical-text">
+    Est. MMXXIV · Southside Studio
+  </div>
+
+  <div class="relative z-10 w-full max-w-[1280px] mx-auto px-6 md:px-10 pb-16 md:pb-24">
+    <!-- Open status -->
+    <div class="reveal flex items-center gap-3 mb-8">
+      <span class="open-dot pulse-dot"></span>
+      <span class="text-[11px] tracking-[0.32em] uppercase text-on-surface-variant font-medium">
+        Open today until 7 PM &nbsp;·&nbsp; Next chair: <span class="text-tertiary">4:30 PM</span>
+      </span>
+    </div>
+
+    <!-- Display headline -->
+    <h1 class="display reveal reveal-delay-1 text-on-surface mb-8" style="font-size: clamp(58px, 10vw, 148px);">
+      Steel.<br/>
+      Steam.<br/>
+      <span class="italic-accent">Silence.</span>
+    </h1>
+
+    <!-- Subhead -->
+    <p class="reveal reveal-delay-2 max-w-xl text-on-surface-variant mb-10 text-lg md:text-xl leading-relaxed font-light">
+      Hot-towel shaves and master fades on Jacksonville's Southside.
+      Walk in tense, walk out razor-sharp — <span class="text-on-surface">thirty minutes flat</span>.
+    </p>
+
+    <!-- CTAs -->
+    <div class="reveal reveal-delay-3 flex flex-wrap items-center gap-4 mb-6">
+      <a href="booking.html" class="cta brass-glow-strong">
+        Reserve My Chair <span class="cta-arrow">→</span>
+      </a>
+      <a href="tel:+19045550123" class="cta-ghost">
+        <span class="material-symbols-outlined text-[18px]">call</span>
+        (904) 555-0123
+      </a>
+    </div>
+
+    <!-- CTA microcopy -->
+    <p class="reveal reveal-delay-4 text-xs text-on-surface-variant tracking-wide mb-12 max-w-md">
+      60 seconds · No account · Free cancellation up to 4 hours before your chair.
+    </p>
+
+    <!-- Trust strip -->
+    <div class="reveal reveal-delay-5 flex flex-wrap items-center gap-x-8 gap-y-4 pt-8 border-t border-outline/40 max-w-3xl">
+      <div class="flex items-center gap-3">
+        <div class="star-row">
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+        </div>
+        <span class="text-sm text-on-surface"><strong class="font-semibold">4.9</strong> <span class="text-on-surface-variant">/ 312 Google reviews</span></span>
+      </div>
+      <div class="hidden sm:block w-px h-5 bg-outline/40"></div>
+      <div class="text-sm text-on-surface-variant">
+        <strong class="text-on-surface font-semibold">12,400+</strong> cuts since 2024
+      </div>
+      <div class="hidden sm:block w-px h-5 bg-outline/40"></div>
+      <div class="text-sm text-on-surface-variant">Walk-ins welcome</div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="hidden md:flex absolute right-10 bottom-10 items-center gap-3 text-[11px] tracking-[0.3em] uppercase text-on-surface-variant">
+      Scroll
+      <span class="w-12 h-px bg-tertiary"></span>
+    </div>
+  </div>
 </header>
-<!-- Expert Section (Bento Grid) -->
-<section class="py-xl bg-surface-container-lowest">
-<div class="container mx-auto max-w-[1200px] px-8">
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
-<div class="md:col-span-8 bg-surface-container-low p-md border border-outline-variant/30 leather-texture relative overflow-hidden group">
-<div class="relative z-10">
-<h2 class="font-headline-lg text-on-surface mb-4">The Master Barbers</h2>
-<p class="font-body-md text-on-surface-variant max-w-md">
-                            Our artisans bring decades of combined experience, specializing in precision fades, hot towel shaves, and classic beard sculpting. Every cut is a signature of excellence.
-                        </p>
-</div>
-<div class="absolute -right-10 -bottom-10 opacity-10 group-hover:opacity-20 transition-opacity">
-<span class="material-symbols-outlined text-[200px]" data-icon="content_cut">content_cut</span>
-</div>
-</div>
-<div class="md:col-span-4 bg-secondary-container p-md border border-outline-variant/30 leather-texture flex flex-col justify-between">
-<div>
-<span class="material-symbols-outlined text-tertiary mb-4" data-icon="verified">verified</span>
-<h3 class="font-headline-md text-on-secondary-fixed mb-2">Heritage Quality</h3>
-<p class="font-label-sm text-on-secondary-fixed-variant uppercase">Certified Master Craftsmanship</p>
-</div>
-<div class="mt-8">
-<img alt="Barber detail" class="w-full h-32 object-cover grayscale brightness-50" data-alt="close-up of a barber's hands expertly using a straight razor on a client with warm cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvetjnu9LcA2wC3jZp6YhbjaDhJJ5COIUQ0GA4OONLFQzqGeZxCOQXSliV296zBsLOTkPHu3gC9GfonxlFS1AzoaFq5yBV19SdOLlGZ1w_HQcVD1V6i1hpiBcCbjWicjv5OBM_urDvxLbhWq0gm9nBrL9DTaoAePHvHyl7hUuT79hPmr-mIoK1NOOoX2Kb2FEX7i5cZe4VX3OaTd3FsWQGfcs-C4m9Z4LbXnXLdykwuxddlGCYnhAatKs7-7YtGHddSrgFUjqPgVyh"/>
-</div>
-</div>
-<div class="md:col-span-4 bg-surface-container-high p-md border border-outline-variant/30">
-<h4 class="font-headline-md text-tertiary mb-6">Service Menu</h4>
-<ul class="space-y-4">
-<li class="flex items-end">
-<span class="font-body-md text-on-surface">Master Cut</span>
-<div class="dotted-leader"></div>
-<span class="font-serif text-tertiary">$45</span>
-</li>
-<li class="flex items-end">
-<span class="font-body-md text-on-surface">Straight Razor Shave</span>
-<div class="dotted-leader"></div>
-<span class="font-serif text-tertiary">$35</span>
-</li>
-<li class="flex items-end">
-<span class="font-body-md text-on-surface">Beard Sculpting</span>
-<div class="dotted-leader"></div>
-<span class="font-serif text-tertiary">$25</span>
-</li>
-</ul>
-</div>
-<div class="md:col-span-8 relative min-h-[300px]">
-<img alt="Interior" class="absolute inset-0 w-full h-full object-cover grayscale" data-alt="wide shot of a luxury barbershop interior with dark wood, leather chairs, and warm brass fixtures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtxHTzTfZX6ny7Jx-rUlH3QaERzMmc8dZYZEQXDzNKouBIvl-5cp9htNh5QOYjLfj_VHaQYTXbFkfy2kt2qlXmwqTtwvTtx5g0U4DK-wjgeBLZJZE282wHdgpEP95xZRXs-qjYIghWvAI0e9-0qY_LVPvPlo2k59UO8ZJTzsMTTUwWfa8uWm4TO_MaNX0ylWEHPezbcEItWq0qpBFUfnH5gxZ993tAx_UctCd9Iji9jZqxgEKLhQzqx4GyegATnvLvWe6aD9iIn30T"/>
-<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
-<div class="absolute bottom-8 left-8">
-<p class="font-label-sm text-tertiary tracking-widest uppercase mb-2">Sanctuary of Grooming</p>
-<h3 class="font-headline-lg text-white">The Southside Studio</h3>
-</div>
-</div>
-</div>
-</div>
+
+<!-- ===================== FEATURED-IN MARQUEE ===================== -->
+<section class="border-y border-outline/40 bg-surface-low/60 py-7 overflow-hidden">
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="marquee-item">Featured in <span class="text-on-surface" style="font-style:normal; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; font-size:13px; font-family:'Manrope',sans-serif;">Folio Weekly</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <span class="marquee-item"><span class="text-on-surface" style="font-style:normal; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; font-size:13px; font-family:'Manrope',sans-serif;">Jacksonville Magazine</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <span class="marquee-item">Best Barber 2025 — <span class="text-tertiary" style="font-style:normal;">Folio Reader's Choice</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <span class="marquee-item"><span class="text-on-surface" style="font-style:normal; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; font-size:13px; font-family:'Manrope',sans-serif;">EU Jacksonville</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <span class="marquee-item">As heard on <span class="text-on-surface" style="font-style:normal; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; font-size:13px; font-family:'Manrope',sans-serif;">WJCT 89.9</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee-item">Featured in <span class="text-on-surface" style="font-style:normal; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; font-size:13px; font-family:'Manrope',sans-serif;">Folio Weekly</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <span class="marquee-item"><span class="text-on-surface" style="font-style:normal; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; font-size:13px; font-family:'Manrope',sans-serif;">Jacksonville Magazine</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <span class="marquee-item">Best Barber 2025 — <span class="text-tertiary" style="font-style:normal;">Folio Reader's Choice</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <span class="marquee-item"><span class="text-on-surface" style="font-style:normal; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; font-size:13px; font-family:'Manrope',sans-serif;">EU Jacksonville</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+      <span class="marquee-item">As heard on <span class="text-on-surface" style="font-style:normal; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; font-size:13px; font-family:'Manrope',sans-serif;">WJCT 89.9</span></span>
+      <span class="marquee-item"><span class="dot"></span></span>
+    </div>
+  </div>
 </section>
-<!-- Location Section -->
-<section class="py-xl bg-background border-t border-stone-800">
-<div class="container mx-auto max-w-[1200px] px-8">
-<div class="flex flex-col md:flex-row gap-xl items-center">
-<div class="flex-1 w-full">
-<div class="bg-surface-container-high p-lg border border-outline-variant/20 relative overflow-hidden">
-<div class="absolute top-0 right-0 p-8 opacity-5">
-<span class="material-symbols-outlined text-[120px]" data-icon="location_on">location_on</span>
-</div>
-<h2 class="font-headline-xl text-on-surface mb-8">Visit Us</h2>
-<div class="space-y-6">
-<div class="flex gap-4">
-<span class="material-symbols-outlined text-tertiary" data-icon="pin_drop">pin_drop</span>
-<div>
-<p class="font-label-sm text-tertiary uppercase mb-1">Our Address</p>
-<p class="font-headline-md text-on-surface">3505 Southside Blvd<br/>Jacksonville, FL 32216</p>
-</div>
-</div>
-<div class="flex gap-4">
-<span class="material-symbols-outlined text-tertiary" data-icon="schedule">schedule</span>
-<div>
-<p class="font-label-sm text-tertiary uppercase mb-1">Operating Hours</p>
-<p class="font-body-md text-on-surface">Mon - Sat: 9:00 AM - 7:00 PM<br/>Sun: Closed</p>
-</div>
-</div>
-</div>
-<button class="mt-10 flex items-center gap-2 text-tertiary font-label-sm uppercase tracking-widest hover:text-amber-200 transition-colors group">
-                            Get Directions
-                            <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
-</button>
-</div>
-</div>
-<div class="flex-1 w-full h-[400px] grayscale brightness-75 contrast-125 border border-outline-variant/30">
-<div class="w-full h-full bg-surface-container-highest flex items-center justify-center relative">
-<img alt="Map view" class="w-full h-full object-cover" data-alt="stylized architectural map showing urban grid in dark tones with gold highlights" data-location="Jacksonville, FL" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8fg5mWRpb6BJTUuAoJ5TczQkcndMa2zn9Lkqc9t_XdlR9FWSKjiAG1Sx2Oswr7Hr9-q5x-uRzCbyOtcgb55H_1FfM9KP-NI8Hj5QoQ6daar43ecH9NPS5azUzKwfcKPEqcOS9yeIqt-yzjleOavrZ-6IeX8Ksv0_4SSlE88Jq5gM7SrgZb_KW4l2eL-nAbuQD_iHbSITS8l6Jsk2JMktG2J9Oh0HPeh32zzPZy8xd7U-_cahZvxPeaF86NVXGzGOtku7kA-n7fpr2"/>
-<div class="absolute inset-0 bg-tertiary/5"></div>
-</div>
-</div>
-</div>
-</div>
+
+<!-- ===================== WHY THIS CHAIR ===================== -->
+<section id="why" class="relative py-24 md:py-32">
+  <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+    <div class="reveal grid md:grid-cols-12 gap-10 mb-16 md:mb-24 items-end">
+      <div class="md:col-span-3">
+        <span class="numeral">01 / The Promise</span>
+      </div>
+      <div class="md:col-span-9">
+        <h2 class="display text-on-surface" style="font-size: clamp(40px, 6vw, 84px);">
+          Why <span class="italic-accent">this</span> chair?
+        </h2>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-px bg-outline/40">
+      <!-- 1 -->
+      <div class="reveal reveal-delay-1 bg-background p-10 md:p-12 group hover:bg-surface-low transition">
+        <div class="flex items-baseline gap-4 mb-8">
+          <span class="stat-num text-5xl">01</span>
+          <span class="hairline-short"></span>
+        </div>
+        <h3 class="display text-3xl mb-5 text-on-surface">Sixty-second booking.</h3>
+        <p class="text-on-surface-variant leading-relaxed text-[15px]">
+          No app. No account. No "create a password and verify your email." Pick a chair, pick a time, done. The same time it takes to text your group chat.
+        </p>
+      </div>
+      <!-- 2 -->
+      <div class="reveal reveal-delay-2 bg-background p-10 md:p-12 group hover:bg-surface-low transition">
+        <div class="flex items-baseline gap-4 mb-8">
+          <span class="stat-num text-5xl">02</span>
+          <span class="hairline-short"></span>
+        </div>
+        <h3 class="display text-3xl mb-5 text-on-surface">Hot towel. <span class="italic-accent">German steel.</span></h3>
+        <p class="text-on-surface-variant leading-relaxed text-[15px]">
+          Solingen-forged razors. Lavender-and-bay rum lather whisked by hand. A hot towel pressed over your jaw long enough that you forget you have a phone in your pocket.
+        </p>
+      </div>
+      <!-- 3 -->
+      <div class="reveal reveal-delay-3 bg-background p-10 md:p-12 group hover:bg-surface-low transition">
+        <div class="flex items-baseline gap-4 mb-8">
+          <span class="stat-num text-5xl">03</span>
+          <span class="hairline-short"></span>
+        </div>
+        <h3 class="display text-3xl mb-5 text-on-surface">Cuts that hold <span class="italic-accent">four weeks.</span></h3>
+        <p class="text-on-surface-variant leading-relaxed text-[15px]">
+          We cut the way it grows back, not just the way it looks today. If your fade falls apart inside four weeks, the next one's on the house. Written into every chair.
+        </p>
+      </div>
+    </div>
+  </div>
 </section>
-<!-- Footer -->
-<footer class="bg-stone-950 border-t border-stone-800 py-12">
-<div class="max-w-[1200px] mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-<div class="flex flex-col items-center md:items-start">
-<div class="text-lg font-bold text-amber-600 font-serif uppercase mb-2">Pintos Barberes Tuyo</div>
-<p class="font-serif text-xs tracking-wide text-stone-500">© 2024 Pintos Barberes Tuyo. Master Craftsmanship.</p>
-</div>
-<div class="flex flex-wrap justify-center gap-8">
-<a class="font-serif text-xs tracking-wide text-stone-500 hover:text-amber-400 transition-all cursor-pointer" href="#">3505 Southside Blvd, Jacksonville, FL 32216</a>
-<a class="font-serif text-xs tracking-wide text-stone-500 hover:text-amber-400 transition-all cursor-pointer" href="#">(904) 555-0123</a>
-<a class="font-serif text-xs tracking-wide text-stone-500 hover:text-amber-400 transition-all cursor-pointer" href="#">Privacy Policy</a>
-</div>
-<div class="flex gap-4">
-<a class="text-stone-500 hover:text-amber-500 transition-colors" href="#">
-<span class="material-symbols-outlined" data-icon="brand_awareness">brand_awareness</span>
-</a>
-<a class="text-stone-500 hover:text-amber-500 transition-colors" href="#">
-<span class="material-symbols-outlined" data-icon="share">share</span>
-</a>
-</div>
-</div>
+
+<!-- ===================== THE STUDIO (BENTO) ===================== -->
+<section id="story" class="py-24 md:py-32 bg-surface-low/40 border-t border-outline/40 relative">
+  <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+    <div class="reveal grid md:grid-cols-12 gap-10 mb-16 items-end">
+      <div class="md:col-span-3">
+        <span class="numeral">02 / The Studio</span>
+      </div>
+      <div class="md:col-span-9">
+        <h2 class="display text-on-surface" style="font-size: clamp(40px, 6vw, 84px);">
+          A sanctuary,<br/><span class="italic-accent">not a salon.</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+      <!-- Master barbers -->
+      <div class="reveal md:col-span-8 leather-panel p-10 md:p-14 border border-outline/40 relative overflow-hidden group min-h-[420px] flex flex-col justify-between">
+        <div class="relative z-10 max-w-md">
+          <span class="eyebrow mb-6">The Chairs</span>
+          <h3 class="display text-4xl md:text-5xl mb-6 text-on-surface mt-6">Three masters. <span class="italic-accent">Forty-five years</span> behind the chair, between them.</h3>
+          <p class="text-on-surface-variant leading-relaxed text-[15px] mb-8">
+            Tomás (22 years, signature: skin fade with razor edge), Adelina (14 years, signature: scissor work + beard architecture), Luca (9 years, signature: the long taper).
+          </p>
+          <a href="services.html" class="inline-flex items-center gap-3 text-tertiary text-[12px] tracking-[0.22em] uppercase font-semibold hover:gap-5 transition-all">
+            Meet the Chairs <span class="cta-arrow">→</span>
+          </a>
+        </div>
+        <div class="absolute -right-8 -bottom-12 opacity-[0.07] group-hover:opacity-[0.14] transition-opacity">
+          <span class="material-symbols-outlined text-[280px] text-tertiary">content_cut</span>
+        </div>
+      </div>
+
+      <!-- Heritage badge -->
+      <div class="reveal reveal-delay-1 md:col-span-4 bg-leather/80 p-10 border border-outline/40 flex flex-col justify-between min-h-[420px]">
+        <div>
+          <span class="material-symbols-outlined text-tertiary text-[36px] mb-6 block" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+          <h3 class="display text-2xl md:text-3xl text-on-surface mb-3">Master Certified.</h3>
+          <p class="text-[12px] tracking-[0.18em] uppercase text-on-surface-variant font-semibold">Florida Barber Board · Lic. #BL-9182</p>
+        </div>
+        <div class="mt-8">
+          <img alt="Detail of barber's hands with a straight razor" class="w-full h-36 object-cover grayscale brightness-50"
+               src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvetjnu9LcA2wC3jZp6YhbjaDhJJ5COIUQ0GA4OONLFQzqGeZxCOQXSliV296zBsLOTkPHu3gC9GfonxlFS1AzoaFq5yBV19SdOLlGZ1w_HQcVD1V6i1hpiBcCbjWicjv5OBM_urDvxLbhWq0gm9nBrL9DTaoAePHvHyl7hUuT79hPmr-mIoK1NOOoX2Kb2FEX7i5cZe4VX3OaTd3FsWQGfcs-C4m9Z4LbXnXLdykwuxddlGCYnhAatKs7-7YtGHddSrgFUjqPgVyh"/>
+        </div>
+      </div>
+
+      <!-- Service menu -->
+      <div class="reveal md:col-span-4 bg-surface-high/60 p-10 border border-outline/40 min-h-[460px]">
+        <span class="eyebrow mb-6">The Menu</span>
+        <h4 class="display text-3xl text-tertiary mt-6 mb-8">A short list,<br/>done well.</h4>
+        <ul class="space-y-5">
+          <li class="flex items-end">
+            <span class="text-[15px] text-on-surface">Master Cut</span>
+            <div class="dotted-leader"></div>
+            <span class="display text-tertiary text-2xl">$45</span>
+          </li>
+          <li class="flex items-end">
+            <span class="text-[15px] text-on-surface">Straight Razor Shave</span>
+            <div class="dotted-leader"></div>
+            <span class="display text-tertiary text-2xl">$35</span>
+          </li>
+          <li class="flex items-end">
+            <span class="text-[15px] text-on-surface">Beard Sculpting</span>
+            <div class="dotted-leader"></div>
+            <span class="display text-tertiary text-2xl">$25</span>
+          </li>
+          <li class="flex items-end">
+            <span class="text-[15px] text-on-surface">The Full Ritual</span>
+            <div class="dotted-leader"></div>
+            <span class="display text-tertiary text-2xl">$95</span>
+          </li>
+          <li class="flex items-end">
+            <span class="text-[15px] text-on-surface-variant italic">Father &amp; Son</span>
+            <div class="dotted-leader"></div>
+            <span class="display text-tertiary text-2xl">$70</span>
+          </li>
+        </ul>
+        <a href="services.html" class="mt-10 inline-flex items-center gap-3 text-tertiary text-[12px] tracking-[0.22em] uppercase font-semibold hover:gap-5 transition-all">
+          Full Menu <span class="cta-arrow">→</span>
+        </a>
+      </div>
+
+      <!-- Studio image -->
+      <div class="reveal reveal-delay-1 md:col-span-8 relative min-h-[460px] overflow-hidden border border-outline/40 group">
+        <img alt="Wide view of a luxury barbershop interior with leather chairs and brass fixtures"
+             class="absolute inset-0 w-full h-full object-cover grayscale-[40%] group-hover:scale-105 transition-transform duration-[1200ms]"
+             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtxHTzTfZX6ny7Jx-rUlH3QaERzMmc8dZYZEQXDzNKouBIvl-5cp9htNh5QOYjLfj_VHaQYTXbFkfy2kt2qlXmwqTtwvTtx5g0U4DK-wjgeBLZJZE282wHdgpEP95xZRXs-qjYIghWvAI0e9-0qY_LVPvPlo2k59UO8ZJTzsMTTUwWfa8uWm4TO_MaNX0ylWEHPezbcEItWq0qpBFUfnH5gxZ993tAx_UctCd9Iji9jZqxgEKLhQzqx4GyegATnvLvWe6aD9iIn30T"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent"></div>
+        <div class="absolute bottom-10 left-10 right-10 z-10">
+          <span class="numeral block mb-3">Sanctuary of Grooming</span>
+          <h3 class="display text-3xl md:text-4xl text-on-surface">The Southside Studio</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stat row -->
+    <div class="reveal mt-16 md:mt-24 grid grid-cols-2 md:grid-cols-4 gap-y-10 gap-x-6 border-t border-outline/40 pt-12">
+      <div>
+        <div class="stat-num text-6xl md:text-7xl mb-2">12,400</div>
+        <div class="text-[11px] tracking-[0.28em] uppercase text-on-surface-variant">Cuts since 2024</div>
+      </div>
+      <div>
+        <div class="stat-num text-6xl md:text-7xl mb-2">4.9<span class="text-3xl">★</span></div>
+        <div class="text-[11px] tracking-[0.28em] uppercase text-on-surface-variant">312 Google reviews</div>
+      </div>
+      <div>
+        <div class="stat-num text-6xl md:text-7xl mb-2">82<span class="text-3xl">%</span></div>
+        <div class="text-[11px] tracking-[0.28em] uppercase text-on-surface-variant">Repeat clients</div>
+      </div>
+      <div>
+        <div class="stat-num text-6xl md:text-7xl mb-2">30<span class="text-3xl"> min</span></div>
+        <div class="text-[11px] tracking-[0.28em] uppercase text-on-surface-variant">Average chair time</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section id="voices" class="py-24 md:py-32 bg-background relative overflow-hidden">
+  <div class="max-w-[1280px] mx-auto px-6 md:px-10 relative z-10">
+    <div class="reveal grid md:grid-cols-12 gap-10 mb-16 items-end">
+      <div class="md:col-span-3">
+        <span class="numeral">03 / Voices</span>
+      </div>
+      <div class="md:col-span-9">
+        <h2 class="display text-on-surface" style="font-size: clamp(40px, 6vw, 84px);">
+          Heard around the <span class="italic-accent">chair.</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+      <!-- Quote 1 -->
+      <figure class="reveal bg-surface-low/60 border border-outline/30 p-10 flex flex-col justify-between min-h-[360px]">
+        <div>
+          <span class="display italic-accent text-7xl leading-none block mb-2">"</span>
+          <blockquote class="pullquote text-2xl mb-8">
+            First barber I haven't had to "fix" myself the next morning. Booked the next four weeks before I left the chair.
+          </blockquote>
+        </div>
+        <figcaption class="flex items-center gap-4 pt-6 border-t border-outline/30">
+          <img alt="Client portrait" class="avatar"
+               src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=160&h=160&fit=crop"/>
+          <div>
+            <div class="text-on-surface font-semibold text-sm">Marcus T.</div>
+            <div class="text-on-surface-variant text-xs tracking-wide">Riverside · Master Cut</div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Quote 2 -->
+      <figure class="reveal reveal-delay-1 bg-surface-low/60 border border-outline/30 p-10 flex flex-col justify-between min-h-[360px]">
+        <div>
+          <span class="display italic-accent text-7xl leading-none block mb-2">"</span>
+          <blockquote class="pullquote text-2xl mb-8">
+            The hot towel and the silence are the closest thing to therapy that's covered by my HSA, except it isn't and I don't care.
+          </blockquote>
+        </div>
+        <figcaption class="flex items-center gap-4 pt-6 border-t border-outline/30">
+          <img alt="Client portrait" class="avatar"
+               src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=160&h=160&fit=crop"/>
+          <div>
+            <div class="text-on-surface font-semibold text-sm">Devon A.</div>
+            <div class="text-on-surface-variant text-xs tracking-wide">San Marco · The Full Ritual</div>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Quote 3 -->
+      <figure class="reveal reveal-delay-2 bg-surface-low/60 border border-outline/30 p-10 flex flex-col justify-between min-h-[360px]">
+        <div>
+          <span class="display italic-accent text-7xl leading-none block mb-2">"</span>
+          <blockquote class="pullquote text-2xl mb-8">
+            Brought my dad in for his birthday. Two chairs, no small talk needed, both of us walked out looking ten years younger. He keeps texting me about it.
+          </blockquote>
+        </div>
+        <figcaption class="flex items-center gap-4 pt-6 border-t border-outline/30">
+          <img alt="Client portrait" class="avatar"
+               src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=160&h=160&fit=crop"/>
+          <div>
+            <div class="text-on-surface font-semibold text-sm">Ray V.</div>
+            <div class="text-on-surface-variant text-xs tracking-wide">Mandarin · Father &amp; Son</div>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="reveal mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-on-surface-variant">
+      <div class="flex items-center gap-2">
+        <div class="star-row">
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="material-symbols-outlined star" style="font-variation-settings: 'FILL' 1;">star</span>
+        </div>
+        <span class="text-on-surface font-semibold">4.9</span> from 312 Google reviews
+      </div>
+      <span class="hidden sm:inline w-px h-4 bg-outline/40"></span>
+      <a href="#" class="text-tertiary hover:text-on-surface transition tracking-wide underline-offset-4 hover:underline">Read all reviews →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RISK REVERSAL BANNER ===================== -->
+<section class="relative py-20 border-y border-outline/40 leather-panel overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-r from-background/70 via-background/30 to-background/70"></div>
+  <div class="max-w-[1100px] mx-auto px-6 md:px-10 relative z-10 text-center">
+    <span class="numeral block mb-6">A guarantee, in writing</span>
+    <h3 class="display text-on-surface" style="font-size: clamp(36px, 5.6vw, 72px); line-height: 1.05;">
+      Your first cut, <span class="italic-accent">on us</span>,<br/>if it isn't perfect.
+    </h3>
+    <p class="mt-8 max-w-xl mx-auto text-on-surface-variant text-lg leading-relaxed">
+      Walk out, sleep on it, look in the mirror Monday morning. If it's not the cleanest cut you've worn this year, the next one is free. Every chair, every barber, no fine print.
+    </p>
+    <div class="mt-10 flex flex-wrap justify-center gap-4">
+      <a href="booking.html" class="cta brass-glow-strong">Reserve My Chair <span class="cta-arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="py-24 md:py-32">
+  <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+    <div class="reveal grid md:grid-cols-12 gap-10 mb-12 items-end">
+      <div class="md:col-span-3">
+        <span class="numeral">04 / The Fine Print</span>
+      </div>
+      <div class="md:col-span-9">
+        <h2 class="display text-on-surface" style="font-size: clamp(40px, 6vw, 84px);">
+          The questions <span class="italic-accent">we get most.</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="reveal max-w-4xl">
+      <details>
+        <summary>I'm new — what should I expect on my first visit?</summary>
+        <div class="faq-body">
+          Show up five minutes early. We'll pour you a coffee or a bourbon (if it's after 4 PM), spend the first ten minutes talking about what you actually want — not just what cut you've been getting since 2018 — and then we'll cut. Total chair time runs 30 minutes for a Master Cut, 60 for the Full Ritual.
+        </div>
+      </details>
+      <details>
+        <summary>What if I'm running late?</summary>
+        <div class="faq-body">
+          Up to 10 minutes is fine — text the studio, we'll hold the chair. Past 15 minutes we may need to shorten the service or reschedule, depending on what's behind you on the books.
+        </div>
+      </details>
+      <details>
+        <summary>Do you take walk-ins?</summary>
+        <div class="faq-body">
+          Yes — but Saturdays and Friday afternoons are usually booked solid. Tuesday through Thursday before 2 PM is when walk-ins almost always get a chair within 15 minutes.
+        </div>
+      </details>
+      <details>
+        <summary>Can I tip in the booking app?</summary>
+        <div class="faq-body">
+          Yes — tip in the app, in cash, or on the card terminal at checkout. None of our barbers will ever ask, suggest, or guilt you. You're not buying our affection, you're buying a haircut.
+        </div>
+      </details>
+      <details>
+        <summary>What if I don't love the cut?</summary>
+        <div class="faq-body">
+          Tell us before you leave the chair and we'll fix it on the spot. If something's off after you've slept on it, come back inside seven days — we'll re-cut it free, every time. If it's still not right after that, your next full service is on the house.
+        </div>
+      </details>
+      <details>
+        <summary>Do you cut all hair types and textures?</summary>
+        <div class="faq-body">
+          Every chair handles every texture — straight, wavy, curly, coily, locs, fine, thick. Adelina specializes in scissor-over-comb work for textured hair; Tomás is the skin-fade-and-line-up master. Tell us what you want when you book and we'll seat you with the right chair.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SANCTUARY (LOCATION) ===================== -->
+<section id="sanctuary" class="py-24 md:py-32 bg-surface-low/40 border-t border-outline/40">
+  <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+    <div class="reveal grid md:grid-cols-12 gap-10 mb-16 items-end">
+      <div class="md:col-span-3">
+        <span class="numeral">05 / The Sanctuary</span>
+      </div>
+      <div class="md:col-span-9">
+        <h2 class="display text-on-surface" style="font-size: clamp(40px, 6vw, 84px);">
+          Find <span class="italic-accent">us.</span>
+        </h2>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-12 gap-8">
+      <div class="reveal md:col-span-5 leather-panel border border-outline/40 p-10 md:p-12 relative overflow-hidden">
+        <div class="absolute top-0 right-0 p-8 opacity-[0.06]">
+          <span class="material-symbols-outlined text-[160px] text-tertiary">location_on</span>
+        </div>
+        <div class="relative z-10 space-y-10">
+          <div>
+            <p class="text-[11px] tracking-[0.28em] uppercase text-tertiary mb-3 font-semibold">Address</p>
+            <p class="display text-2xl md:text-3xl text-on-surface leading-tight">
+              3505 Southside Blvd<br/>Jacksonville, FL 32216
+            </p>
+            <a href="https://maps.google.com/?q=3505+Southside+Blvd+Jacksonville+FL+32216" target="_blank" rel="noopener"
+               class="mt-5 inline-flex items-center gap-3 text-tertiary text-[12px] tracking-[0.22em] uppercase font-semibold hover:gap-5 transition-all">
+              Open in Maps <span class="cta-arrow">→</span>
+            </a>
+          </div>
+
+          <div class="hairline"></div>
+
+          <div>
+            <p class="text-[11px] tracking-[0.28em] uppercase text-tertiary mb-3 font-semibold">Hours</p>
+            <ul class="space-y-2 text-on-surface text-[15px]">
+              <li class="flex justify-between"><span>Monday — Friday</span><span class="text-on-surface-variant">9 AM — 7 PM</span></li>
+              <li class="flex justify-between"><span>Saturday</span><span class="text-on-surface-variant">8 AM — 6 PM</span></li>
+              <li class="flex justify-between"><span>Sunday</span><span class="text-on-surface-variant italic">Closed</span></li>
+            </ul>
+          </div>
+
+          <div class="hairline"></div>
+
+          <div>
+            <p class="text-[11px] tracking-[0.28em] uppercase text-tertiary mb-3 font-semibold">Contact</p>
+            <a href="tel:+19045550123" class="display text-2xl text-on-surface hover:text-tertiary transition block">(904) 555-0123</a>
+            <a href="mailto:hello@pintosbarberes.com" class="text-on-surface-variant hover:text-tertiary transition mt-2 inline-block">hello@pintosbarberes.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-1 md:col-span-7 relative min-h-[480px] border border-outline/40 overflow-hidden">
+        <img alt="Stylized map of the Southside Studio location"
+             class="absolute inset-0 w-full h-full object-cover grayscale brightness-75 contrast-125"
+             src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8fg5mWRpb6BJTUuAoJ5TczQkcndMa2zn9Lkqc9t_XdlR9FWSKjiAG1Sx2Oswr7Hr9-q5x-uRzCbyOtcgb55H_1FfM9KP-NI8Hj5QoQ6daar43ecH9NPS5azUzKwfcKPEqcOS9yeIqt-yzjleOavrZ-6IeX8Ksv0_4SSlE88Jq5gM7SrgZb_KW4l2eL-nAbuQD_iHbSITS8l6Jsk2JMktG2J9Oh0HPeh32zzPZy8xd7U-_cahZvxPeaF86NVXGzGOtku7kA-n7fpr2"/>
+        <div class="absolute inset-0 bg-gradient-to-tr from-background/70 via-transparent to-tertiary/10"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+          <div class="relative">
+            <span class="absolute inset-0 rounded-full bg-tertiary/30 animate-ping"></span>
+            <span class="relative block w-5 h-5 rounded-full bg-tertiary brass-glow-strong"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FINAL CTA ===================== -->
+<section class="relative py-32 md:py-40 overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <div class="absolute inset-0 bg-gradient-to-b from-background via-leather-deep/40 to-background"></div>
+    <div class="absolute inset-0 hero-glow" style="left: 50%; top: 30%; transform: translateX(-50%);"></div>
+  </div>
+  <div class="relative z-10 max-w-[1100px] mx-auto px-6 md:px-10 text-center">
+    <span class="numeral block mb-8">06 / Your Chair</span>
+    <h2 class="display text-on-surface mb-10" style="font-size: clamp(50px, 9vw, 132px); line-height: 0.95;">
+      Ready to look<br/><span class="italic-accent">razor-sharp?</span>
+    </h2>
+    <p class="text-on-surface-variant text-lg md:text-xl max-w-xl mx-auto mb-12 leading-relaxed">
+      The next available chair is at <span class="text-tertiary font-semibold">4:30 PM today</span>. The booking takes about as long as reading this paragraph.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4 mb-6">
+      <a href="booking.html" class="cta brass-glow-strong">Reserve My Chair <span class="cta-arrow">→</span></a>
+      <a href="tel:+19045550123" class="cta-ghost">
+        <span class="material-symbols-outlined text-[18px]">call</span>
+        Call (904) 555-0123
+      </a>
+    </div>
+    <p class="text-xs text-on-surface-variant tracking-wide">
+      60 seconds · No account · Free cancellation up to 4 hours before
+    </p>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="border-t border-outline/40 bg-ink py-16">
+  <div class="max-w-[1280px] mx-auto px-6 md:px-10">
+    <div class="grid md:grid-cols-12 gap-10 mb-12">
+      <div class="md:col-span-5">
+        <div class="display text-2xl text-on-surface mb-3">Pintos<span class="italic-accent"> &amp; </span>Barberes</div>
+        <p class="text-on-surface-variant text-sm leading-relaxed max-w-sm">
+          Hot-towel shaves, master fades and a quiet chair on Jacksonville's Southside. Steel. Steam. Silence.
+        </p>
+      </div>
+      <div class="md:col-span-3">
+        <p class="text-[11px] tracking-[0.28em] uppercase text-tertiary mb-4 font-semibold">Visit</p>
+        <a href="https://maps.google.com/?q=3505+Southside+Blvd+Jacksonville+FL+32216" target="_blank" rel="noopener"
+           class="text-on-surface-variant hover:text-tertiary text-sm leading-relaxed block">
+          3505 Southside Blvd<br/>Jacksonville, FL 32216
+        </a>
+      </div>
+      <div class="md:col-span-2">
+        <p class="text-[11px] tracking-[0.28em] uppercase text-tertiary mb-4 font-semibold">Reach</p>
+        <a href="tel:+19045550123" class="text-on-surface-variant hover:text-tertiary text-sm block mb-1">(904) 555-0123</a>
+        <a href="mailto:hello@pintosbarberes.com" class="text-on-surface-variant hover:text-tertiary text-sm block">hello@pintosbarberes.com</a>
+      </div>
+      <div class="md:col-span-2">
+        <p class="text-[11px] tracking-[0.28em] uppercase text-tertiary mb-4 font-semibold">Follow</p>
+        <div class="flex gap-4">
+          <a href="#" aria-label="Instagram" class="text-on-surface-variant hover:text-tertiary transition">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok" class="text-on-surface-variant hover:text-tertiary transition">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.3c-1.6-.4-2.9-1.6-3.4-3.1H13v12.4c0 1.5-1.2 2.7-2.7 2.7s-2.7-1.2-2.7-2.7 1.2-2.7 2.7-2.7c.3 0 .6 0 .8.1V9.7c-.3 0-.6-.1-.8-.1-3 0-5.4 2.4-5.4 5.4s2.4 5.4 5.4 5.4 5.4-2.4 5.4-5.4V9.4c1.2.9 2.7 1.4 4.3 1.4V8.1c-.5 0-1-.1-1.4-.2v-1.6z"/></svg>
+          </a>
+          <a href="#" aria-label="Google Reviews" class="text-on-surface-variant hover:text-tertiary transition">
+            <span class="material-symbols-outlined text-[20px]">reviews</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="hairline mb-8"></div>
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-xs tracking-wide text-on-surface-variant">
+      <p>© 2026 Pintos &amp; Barberes Tuyo. Master craftsmanship, in writing.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-tertiary transition">Privacy</a>
+        <a href="#" class="hover:text-tertiary transition">Terms</a>
+        <a href="#" class="hover:text-tertiary transition">Accessibility</a>
+      </div>
+    </div>
+  </div>
 </footer>
-</body></html>
+
+<!-- ===================== STICKY MOBILE CTA BAR ===================== -->
+<div id="mobileBar" class="mobile-bar">
+  <a href="tel:+19045550123" class="flex items-center justify-center gap-2 px-5 py-4 border-r border-outline/40 text-on-surface text-[12px] tracking-[0.18em] uppercase font-semibold">
+    <span class="material-symbols-outlined text-[18px]">call</span>
+    Call
+  </a>
+  <a href="booking.html" class="flex items-center justify-center gap-2 px-5 py-4 bg-gradient-to-r from-tertiary-dim to-tertiary text-ink text-[12px] tracking-[0.18em] uppercase font-bold">
+    Reserve My Chair <span>→</span>
+  </a>
+</div>
+
+<script>
+  // Scroll-reveal via IntersectionObserver
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => io.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('in'));
+  }
+
+  // Sticky mobile CTA bar — show after hero
+  const bar = document.getElementById('mobileBar');
+  const hero = document.querySelector('header');
+  if (bar && hero && 'IntersectionObserver' in window) {
+    const heroIO = new IntersectionObserver(([entry]) => {
+      bar.classList.toggle('show', !entry.isIntersecting);
+    }, { threshold: 0.05 });
+    heroIO.observe(hero);
+  }
+
+  // Nav shrink on scroll
+  const nav = document.getElementById('topnav');
+  let lastY = 0;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y > 80) nav.style.padding = '0';
+    else nav.style.padding = '';
+    lastY = y;
+  }, { passive: true });
+</script>
+</body>
+</html>
