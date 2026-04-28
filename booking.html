@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book Your Appointment | Pintos Barberes Tuyo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ffb4ab",
+                    "on-tertiary-container": "#997835",
+                    "on-tertiary-fixed-variant": "#5d4201",
+                    "background": "#121414",
+                    "secondary-fixed-dim": "#e7bdb1",
+                    "surface-dim": "#121414",
+                    "on-secondary-fixed": "#2c160e",
+                    "on-primary": "#313030",
+                    "secondary-fixed": "#ffdbd0",
+                    "surface": "#121414",
+                    "tertiary-container": "#1a1000",
+                    "on-secondary-fixed-variant": "#5d4037",
+                    "on-secondary": "#442a22",
+                    "on-surface": "#e2e2e2",
+                    "on-secondary-container": "#d4aca0",
+                    "on-surface-variant": "#c4c7c7",
+                    "on-background": "#e2e2e2",
+                    "error-container": "#93000a",
+                    "on-tertiary": "#412d00",
+                    "primary": "#c8c6c5",
+                    "surface-container": "#1e2020",
+                    "surface-tint": "#c8c6c5",
+                    "surface-bright": "#38393a",
+                    "on-primary-fixed": "#1c1b1b",
+                    "outline-variant": "#444748",
+                    "primary-fixed": "#e5e2e1",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "inverse-surface": "#e2e2e2",
+                    "tertiary-fixed": "#ffdea5",
+                    "tertiary": "#e9c176",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-tertiary-fixed": "#261900",
+                    "secondary-container": "#5d4037",
+                    "inverse-on-surface": "#2f3131",
+                    "inverse-primary": "#5f5e5e",
+                    "surface-container-highest": "#333535",
+                    "tertiary-fixed-dim": "#e9c176",
+                    "surface-container-lowest": "#0d0e0f",
+                    "surface-variant": "#333535",
+                    "on-error": "#690005",
+                    "outline": "#8e9192",
+                    "primary-container": "#121212",
+                    "on-error-container": "#ffdad6",
+                    "secondary": "#e7bdb1",
+                    "on-primary-container": "#7e7d7d",
+                    "surface-container-low": "#1a1c1c",
+                    "surface-container-high": "#282a2b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "lg": "48px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "xl": "80px",
+                    "margin": "32px",
+                    "gutter": "24px",
+                    "md": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Noto Serif"],
+                    "body-lg": ["Manrope"],
+                    "headline-xl": ["Noto Serif"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["Noto Serif"],
+                    "label-sm": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>.leather-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD--RTmju8MmlqGey07IGXdfZPo5w_--3g1ip4PYNePfkPZBy9l2ocVC2yXrlKR9NCUllr3QHOJgUTE-KzjbJnV-WOizc0Z5UXwC3G7ZrSRUhBIxRI_cUv9gz-aDdfoBXRlt-Zr3u-ZPUcG2xWgi7wiTByz5QIJmG6T9Qy2mMxoHVDNwc66ZjTOTYbAglIfuJpB12zRkImsdKktKDssj6ykvO-LYFAt5yfnmO0oKNn-Zg37gZ7ZMm5f-U1Aud54cXkBWNEJ_tZrpTk1);
+    background-blend-mode: overlay
+    }
+.grain-overlay {
+    position: relative
+    }
+.grain-overlay::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCqhwKZYW447kehjJ74t16uK0EsJhiI4WJ0rssHYEdjISew4c0QCIVYFkQTDzd0RZpYOUmncO5Xpme1rOJOoRi5_548wwLKsu93oGvpvA8ynMg4MdkAoHqS-1P0qtVA4JpIBkYQAAs0z3Rmw4RkX6oFi0wy0DBdERX03QRzWZqJ5cTGI7mNlRC6xc3jD8Kk7ahsgDGqoSi7OoxdqWuEO598-5GbD2fvVjV1-jsqqSvYNYqOHqY1gB6wpvFgt2siQgvPGKc35Fnn2oGZ);
+    opacity: 0.05;
+    pointer-events: none
+    }
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }</style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-tertiary selection:text-on-tertiary">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-stone-950/95 backdrop-blur-sm border-b border-stone-800 shadow-2xl">
+<div class="max-w-[1200px] mx-auto px-8 py-5 flex justify-between items-center">
+<div class="text-xl font-bold tracking-widest text-amber-500 font-serif uppercase">Pintos Barberes Tuyo</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-serif tracking-normal text-sm uppercase text-stone-400 hover:text-amber-200 transition-colors duration-300" href="index.html">Home</a>
+<a class="font-serif tracking-normal text-sm uppercase text-stone-400 hover:text-amber-200 transition-colors duration-300" href="services.html">Services</a>
+<a class="font-serif tracking-normal text-sm uppercase text-stone-400 hover:text-amber-200 transition-colors duration-300" href="#">About Us</a>
+<a class="font-serif tracking-normal text-sm uppercase text-amber-500 border-b-2 border-amber-500 pb-1" href="booking.html">Booking</a>
+<a class="font-serif tracking-normal text-sm uppercase text-stone-400 hover:text-amber-200 transition-colors duration-300" href="#">Location</a>
+</nav>
+<a class="inline-block bg-tertiary text-on-tertiary px-6 py-2 font-serif text-sm uppercase font-bold tracking-wider hover:bg-tertiary-fixed-dim transition-all active:scale-95 shadow-[0_0_15px_rgba(233,193,118,0.3)]" href="booking.html">
+                Book Now
+            </a>
+</div>
+</header>
+<main class="pt-[120px] pb-xl max-w-[1200px] mx-auto px-8 grain-overlay">
+<!-- Header & Progress -->
+<div class="mb-xl text-center">
+<h1 class="font-headline-xl text-headline-xl text-on-background mb-md">Reserve Your Chair</h1>
+<div class="flex justify-center items-center gap-4">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full border border-tertiary flex items-center justify-center text-tertiary font-bold text-xs">01</span>
+<span class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface">Service</span>
+</div>
+<div class="w-12 h-px bg-outline-variant"></div>
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full border border-outline flex items-center justify-center text-outline font-bold text-xs">02</span>
+<span class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant">Barber</span>
+</div>
+<div class="w-12 h-px bg-outline-variant"></div>
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full border border-outline flex items-center justify-center text-outline font-bold text-xs">03</span>
+<span class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant">Time</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Selection Flow -->
+<div class="lg:col-span-8 space-y-md">
+<!-- Service Selection Card (Active State) -->
+<section class="bg-surface-container-low border border-stone-800 p-8 shadow-xl leather-texture relative overflow-hidden">
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="text-tertiary font-label-sm text-label-sm uppercase tracking-[0.2em]">Step One</span>
+<h2 class="text-headline-lg font-headline-lg mt-xs">Select Service</h2>
+</div>
+<span class="material-symbols-outlined text-stone-700 text-4xl">content_cut</span>
+</div>
+<div class="space-y-4">
+<!-- Service Item -->
+<div class="group flex items-center justify-between p-4 border border-stone-800 bg-stone-900/50 hover:border-tertiary transition-all cursor-pointer">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 overflow-hidden border border-stone-800">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="close up of a professional barber performing a precision fade haircut on a client in a vintage shop setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6S6E9XkDdHg_YmjnUgB9hf1vaeiibMHZw_nm4kOxdFeGGC4kvl5pSSXE8h44lGl1FkB3GxwIo_WzIqd2vpgzZlmMgH92hbhG-QRDp0A_lZWxAQ8AJxa2NxIrUp6UB5sHNnpjqO-PGXbPN-MJy7DL-KwvHVwEylHjqzzieNQA0t-Dc_S1GQLP_Xhk45JbMntiHjM05ZihsR2VAmM6_VDVqTtG4KdaTOtqtb4dia-wdWinOHOaYDWATc-fWVz5bUhs498BlAtD8P0YR"/>
+</div>
+<div>
+<h3 class="font-serif text-lg text-on-background group-hover:text-tertiary transition-colors">The Master Cut</h3>
+<p class="text-sm text-on-surface-variant">Precision haircut &amp; style, includes straight razor neck shave.</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-serif text-tertiary text-lg">$45</span>
+<p class="text-xs text-stone-500 uppercase tracking-tighter">45 MIN</p>
+</div>
+</div>
+<!-- Service Item (Selected) -->
+<div class="group flex items-center justify-between p-4 border-2 border-tertiary bg-tertiary/5 relative">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 overflow-hidden border border-tertiary">
+<img class="w-full h-full object-cover" data-alt="professional barber applying hot towel and shaving cream for a classic straight razor shave experience" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjcxO69sEsnu_Jup2VfP9ojwxrMCSB9mPOqA9bWFLzkvEvgdU99oXNpnIhfkwSra56ogsjVQJ6_CzswV68zlIBVDNnCFvxm8DON70EsCI1YVExlKvAoZV9XVi7WgCUbNG5vLTHPI_HQPHw2gQUi7bvT6Hpwy4QxbK8oyKCbBt5HBOm1DRLsw2kMQ3E1oeZ9p06k9m994GLcJ-W8FclfxVi5h-_S1ev_hvANzvM3EvgKK6BnPpR-AWDL_mjT79Vc8q7CZw8R6pSrGqQ"/>
+</div>
+<div>
+<h3 class="font-serif text-lg text-tertiary">Royal Shave &amp; Groom</h3>
+<p class="text-sm text-on-surface-variant">Hot towel, straight razor face shave, and beard sculpting.</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-serif text-tertiary text-lg">$65</span>
+<p class="text-xs text-stone-500 uppercase tracking-tighter">60 MIN</p>
+</div>
+<div class="absolute -top-2 -right-2 bg-tertiary text-on-tertiary px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest">Selected</div>
+</div>
+<!-- Service Item -->
+<div class="group flex items-center justify-between p-4 border border-stone-800 bg-stone-900/50 hover:border-tertiary transition-all cursor-pointer">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 overflow-hidden border border-stone-800">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="close up detail of a barber grooming a thick beard with professional shears and a comb" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7htAnXlmQyN8-vhdutbSWb2T39gY2s5F0UfLTIWNTLxAQOdQ2KQzi4bIaDafBz-0owSG-IOdJ6Kfbv4VMtlK2MhtXg8WBkjiwYOJ6k1VK-KC25ZAp4DgMcck_9IukIbNesRJG9aS-fZdPdN85OcPa6fV5aqm5ZISZ0BT4V3VCTIWSly9TGE_3BBmdhBPvriEqx7rFbBdl8cMjK_frZ2nOylZNsUMqhJP0L3CvmihGYRrZR_6pTWl0CVe8eia5ceplh2mLJ9Rig2bS"/>
+</div>
+<div>
+<h3 class="font-serif text-lg text-on-background group-hover:text-tertiary transition-colors">Beard Maintenance</h3>
+<p class="text-sm text-on-surface-variant">Trim, shape, and conditioning with premium oils.</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-serif text-tertiary text-lg">$30</span>
+<p class="text-xs text-stone-500 uppercase tracking-tighter">30 MIN</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Barber Selection Card -->
+<section class="bg-surface-container border border-stone-800/50 p-8 opacity-60">
+<div class="flex justify-between items-end mb-6">
+<div>
+<span class="text-stone-500 font-label-sm text-label-sm uppercase tracking-[0.2em]">Step Two</span>
+<h2 class="text-headline-lg font-headline-lg mt-xs text-stone-500">Choose Your Master Barber</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Placeholder Barbers -->
+<div class="p-4 border border-stone-800 bg-stone-900/20 flex items-center gap-4">
+<div class="w-12 h-12 bg-stone-800"></div>
+<div class="h-4 w-32 bg-stone-800"></div>
+</div>
+<div class="p-4 border border-stone-800 bg-stone-900/20 flex items-center gap-4">
+<div class="w-12 h-12 bg-stone-800"></div>
+<div class="h-4 w-32 bg-stone-800"></div>
+</div>
+</div>
+</section>
+<!-- Date & Time Card -->
+<section class="bg-surface-container border border-stone-800/50 p-8 opacity-60">
+<div class="flex justify-between items-end mb-6">
+<div>
+<span class="text-stone-500 font-label-sm text-label-sm uppercase tracking-[0.2em]">Step Three</span>
+<h2 class="text-headline-lg font-headline-lg mt-xs text-stone-500">Select Date &amp; Time</h2>
+</div>
+</div>
+<div class="h-40 border border-stone-800 bg-stone-900/20 flex items-center justify-center">
+<span class="text-stone-700 uppercase tracking-widest text-xs">Calendar available after service selection</span>
+</div>
+</section>
+</div>
+<!-- Right Column: Booking Summary -->
+<div class="lg:col-span-4 sticky top-[120px]">
+<aside class="bg-stone-950 border border-stone-800 p-8 shadow-2xl relative overflow-hidden grain-overlay">
+<!-- Subtle metallic border effect -->
+<div class="absolute inset-0 border border-stone-800 pointer-events-none"></div>
+<h3 class="font-serif text-xl text-amber-500 uppercase tracking-widest mb-8 text-center border-b border-stone-800 pb-4">Appointment Detail</h3>
+<div class="space-y-6">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-xs text-stone-500 uppercase tracking-wider mb-1">Selected Service</p>
+<p class="font-serif text-on-background">Royal Shave &amp; Groom</p>
+</div>
+<p class="font-serif text-tertiary">$65</p>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="text-xs text-stone-500 uppercase tracking-wider mb-1">Duration</p>
+<p class="font-serif text-on-background">60 Minutes</p>
+</div>
+</div>
+<div class="pt-6 border-t border-stone-800">
+<div class="flex justify-between items-center mb-8">
+<p class="font-serif text-lg text-on-background uppercase tracking-widest">Total</p>
+<p class="font-serif text-2xl text-tertiary">$65.00</p>
+</div>
+<button class="w-full bg-stone-800 text-stone-500 py-4 font-serif text-sm uppercase font-bold tracking-[0.2em] cursor-not-allowed transition-all">
+                                Continue to Barber
+                            </button>
+<p class="mt-4 text-center text-[10px] text-stone-600 uppercase leading-relaxed tracking-widest">
+                                Secure booking &amp; instant confirmation
+                            </p>
+</div>
+</div>
+<!-- Texture visual decoration -->
+<div class="mt-8 flex justify-center opacity-20">
+<span class="material-symbols-outlined text-6xl text-stone-400">shield</span>
+</div>
+</aside>
+<div class="mt-gutter p-6 border-l-2 border-amber-900 bg-amber-950/10">
+<p class="text-sm text-stone-400 italic">"The art of barbering is not just a cut, it's a sanctuary for the modern gentleman."</p>
+<p class="mt-2 text-xs text-amber-700 font-bold uppercase tracking-widest">— Master Pinto</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-950 border-t border-stone-800 py-12 mt-xl">
+<div class="max-w-[1200px] mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-bold text-amber-600 font-serif uppercase tracking-widest">Pintos Barberes Tuyo</div>
+<div class="flex flex-col md:flex-row items-center gap-6">
+<span class="font-serif text-xs tracking-wide text-stone-500">3505 Southside Blvd, Jacksonville, FL 32216</span>
+<span class="font-serif text-xs tracking-wide text-stone-500">(904) 555-0123</span>
+<a class="font-serif text-xs tracking-wide text-stone-500 hover:text-amber-400 transition-all" href="#">Privacy Policy</a>
+</div>
+<div class="text-stone-500 font-serif text-xs tracking-wide">
+                © 2024 Pintos Barberes Tuyo. Master Craftsmanship.
+            </div>
+</div>
+</footer>
+</body></html>
